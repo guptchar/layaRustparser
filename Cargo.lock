@@ -1187,13 +1187,12 @@ dependencies = [
 
 [[package]]
 name = "noyalib"
-version = "0.0.57"
+version = "0.0.64"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "70b8960f9f4668b69cae4ca71106c84d38ca1ea9f41a9acc20ce55473b967849"
+checksum = "c3cf2ffa70c599216d9382e0d5c6be46e487ca311ad32d330b7e331246eea0ae"
 dependencies = [
  "hashbrown",
  "indexmap",
- "libm",
  "memchr",
  "rustc-hash",
  "serde_core",
